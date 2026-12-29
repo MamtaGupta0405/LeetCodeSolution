@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/MamtaGupta0405/LeetCodeSolution/tree/master/0066-plus-one) |
+| [0227-basic-calculator-ii](https://github.com/MamtaGupta0405/LeetCodeSolution/tree/master/0227-basic-calculator-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MamtaGupta0405/LeetCodeSolution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
@@ -50,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MamtaGupta0405/LeetCodeSolution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## String
+|  |
+| ------- |
+| [0227-basic-calculator-ii](https://github.com/MamtaGupta0405/LeetCodeSolution/tree/master/0227-basic-calculator-ii) |
+## Stack
+|  |
+| ------- |
+| [0227-basic-calculator-ii](https://github.com/MamtaGupta0405/LeetCodeSolution/tree/master/0227-basic-calculator-ii) |
 <!---LeetCode Topics End-->
